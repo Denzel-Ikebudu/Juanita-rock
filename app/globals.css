@@ -1,26 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand-plum: #4B162C;  
+  --brand-sand: #D19C78;   
+  --brand-cream: #F9F7F5;   
+  --brand-gold: #A67C52;  
+  --brand-surface: #F2E8E1; 
+  --gold-light: #D4AF37; 
+  --gold-muted: #C5A059;
+  --gold-gradient: linear-gradient(135deg, #E2C299 0%, #C5A059 100%); 
+  
+  /* Font Stacks */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Global Reset & Base Styles */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--brand-cream);
+  color: #1a1a1a;
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .display-font {
+  font-family: var(--font-heading);
+  color: var(--brand-plum);
+  font-weight: 700;
+}
+
+/* --- Bootstrap Overrides --- */
+.btn-primary {
+  background-color: var(--brand-plum) !important;
+  border-color: var(--brand-plum) !important;
+  font-family: var(--font-body);
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 50px; 
+}
+.btn-secondary {
+  background-color: var(--brand-gold) !important;
+  border-color: var(--brand-sand) !important;
+  font-family: var(--font-body);
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 50px; 
+}
+
+.btn-outline-primary {
+  color: var(--brand-plum) !important;
+  border-color: var(--brand-plum) !important;
+}
+
+.text-primary { color: var(--brand-plum) !important; }
+.bg-primary { background-color: var(--brand-plum) !important; }
+.bg-light { background-color: var(--brand-cream) !important; }
+
+/* Custom Utility for the Sand color */
+.bg-brand-sand { background-color: var(--brand-sand); }
+.text-brand-gold { color: var(--brand-gold); }
+
+/* Smooth transitions for links */
+a {
+  transition: all 0.3s ease;
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+
+a:hover {
+  text-decoration: none !important;
+  color: inherit;
 }
