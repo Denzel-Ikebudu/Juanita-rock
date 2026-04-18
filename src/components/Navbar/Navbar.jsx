@@ -42,7 +42,7 @@ const Navbar = () => {
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 + 0.5 }}
-                className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-white hover:text-brand-plum transition-colors relative group"
+                className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-white hover:text-[var(--brand-plum)] transition-colors relative group"
               >
                 {link.name}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-gold transition-all duration-300 group-hover:w-full" />
@@ -63,7 +63,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button 
               onClick={() => setIsOpen(!isOpen)}
-              className="text-brand-plum focus:outline-none"
+              className="text-white hover:text-[var(--brand-plum)] focus:outline-none"
             >
               {isOpen ? <X size={30} /> : <Menu size={30} />}
             </button>
@@ -85,7 +85,7 @@ const Navbar = () => {
                 <a
                   key={link.name}
                   href={link.href}
-                  className="font-serif text-3xl text-brand-plum"
+                  className="font-serif text-3xl text-white hover:text-[var(--brand-plum)]"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}
