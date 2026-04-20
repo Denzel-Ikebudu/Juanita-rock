@@ -38,7 +38,7 @@ const Hero = () => {
               
               <p className="font-sans text-lg md:text-xl text-brand-plum/80 max-w-lg mb-10 leading-relaxed">
                 Juanita Elpaal Rock provides solid blueprint for lasting relationships and marriage. 
-                Through Coaching and Expert Consultancy and practical tools.
+                Through Coaching and Expert Consultancy with practical tools.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-5">
