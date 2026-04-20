@@ -56,7 +56,7 @@ const Services = () => {
           animate={{ opacity: 1 }}
           className="text-brand-gold font-bold uppercase tracking-[0.3em] text-xs"
         >
-          Your Journey to Wholeness
+          Your Journey to Relationship and Marital Bliss
         </motion.span>
         <motion.h1 
           initial={{ y: 20, opacity: 0 }}

@@ -32,7 +32,7 @@ const Footer = () => {
           
           <div className="lg:flex lg:justify-end">
             <motion.a
-              href=""
+              href="https://chat.whatsapp.com/I4e6UgdF6WXCEsHtQyCafg?mode=gi_t"
               target="_blank"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}

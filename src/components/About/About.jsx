@@ -49,8 +49,8 @@ const AboutPage = () => {
               </h1>
               
               <div className="space-y-6 text-lg md:text-xl text-brand-plum/90 leading-relaxed font-sans">
-                <p className="font-bold">
-                  Marriage consultant, relationship coach, and author of <span className="italic">Love That Lasts.</span>
+                <p className="font-bold uppercase">
+                  Relationship coach, Marriage consultant and author of <span className="italic">Love That Lasts.</span>
                 </p>
 
                 <p>

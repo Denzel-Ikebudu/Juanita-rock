@@ -32,14 +32,13 @@ const Hero = () => {
               transition={{ duration: 0.8, ease: "easeOut" }}
             >
               <h1 className="font-serif text-5xl md:text-8xl text-brand-plum leading-[1.1] mb-6">
-                Love that <br />
-                <span className="italic">Lasts.</span>
+                Are you ready to build a <br />
+                <span className="italic">love that lasts?</span>
               </h1>
               
               <p className="font-sans text-lg md:text-xl text-brand-plum/80 max-w-lg mb-10 leading-relaxed">
-                Juanita Elpaal Rock provides the blueprint for enduring intimacy. 
-                Through soulful coaching and expert consultancy, rediscover the 
-                art of connection.
+                Juanita Elpaal Rock provides solid blueprint for lasting relationships and marriage. 
+                Through Coaching and Expert Consultancy and practical tools.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-5">
@@ -89,7 +88,7 @@ const Hero = () => {
                 className="absolute -bottom-6 -left-6 bg-white p-6 shadow-2xl"
               >
                 <p className="text-xs uppercase tracking-[0.3em] text-brand-gold font-bold mb-1">Latest Release</p>
-                <p className="font-serif text-2xl text-brand-plum leading-none">Love That Lasts</p>
+                <p className="font-serif text-2xl text-brand-plum leading-none">30 Days Relationship Journal</p>
               </motion.div>
             </motion.div>
           </div>
