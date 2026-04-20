@@ -28,11 +28,6 @@ const AboutPage = () => {
                   className="w-full h-auto object-cover opacity-90 transition-all duration-1000"
                 />
               </div>
-
-              {/* Small Label */}
-              <div className="absolute top-8 -left-8 bg-brand-plum text-white py-2 px-6 rotate-[-90deg] hidden md:block">
-                <span className="text-[10px] uppercase tracking-[0.4em] font-bold">The Author</span>
-              </div>
             </div>
           </motion.div>
 

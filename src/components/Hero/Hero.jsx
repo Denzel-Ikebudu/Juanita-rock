@@ -53,7 +53,7 @@ const Hero = () => {
                 </a>
                 <a className='flex items-center' href="#about">
                   <button className="flex items-center gap-3 font-bold uppercase tracking-widest text-sm text-brand-plum group">
-                    About the Author 
+                    About the Coach 
                     <motion.span animate={{ x: [0, 5, 0] }} transition={{ repeat: Infinity, duration: 1.5 }}>
                       <ArrowRight size={18} />
                     </motion.span>
